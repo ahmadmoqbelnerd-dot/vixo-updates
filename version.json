@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "16.0",
-  "apkUrl": "https://github.com/ahmadmoqbelnerd-dot/vixo-updates/releases/download/v16.0/VIXO_ULTRA_v16.apk",
-  "notes": "إصلاح تشغيل المشغّل على الموبايل + إظهار زر تبديل السيرفرات + زر خروج واضح والخروج بضغطتي رجوع + إيقاف التشغيل التلقائي بالفيديو بالخلفية."
+  "versionCode": 17,
+  "versionName": "17.0",
+  "apkUrl": "https://github.com/ahmadmoqbelnerd-dot/vixo-updates/releases/download/v17.0/VIXO_ULTRA_v17.apk",
+  "notes": "إصلاح تنقل الريموت في المسلسلات والأفلام بالكامل + استبدال قائمة المواسم المعلقة بأزرار مواسم سينمائية للريموت + تحسين البحث والسرعة."
 }
