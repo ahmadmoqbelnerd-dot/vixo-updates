@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "15.0",
-  "apkUrl": "https://github.com/ahmadmoqbelnerd-dot/vixo-updates/releases/download/v15.0/VIXO_ULTRA_v15.apk",
-  "notes": "واجهة OSN+ للمسلسلات والأفلام والرئيسية + إصلاح قص البوستر + معاينة فيديو حية كاملة + تخطي المقدمة الذكي + تحسين نسخة الموبايل."
+  "versionCode": 16,
+  "versionName": "16.0",
+  "apkUrl": "https://github.com/ahmadmoqbelnerd-dot/vixo-updates/releases/download/v16.0/VIXO_ULTRA_v16.apk",
+  "notes": "إصلاح تشغيل المشغّل على الموبايل + إظهار زر تبديل السيرفرات + زر خروج واضح والخروج بضغطتي رجوع + إيقاف التشغيل التلقائي بالفيديو بالخلفية."
 }
